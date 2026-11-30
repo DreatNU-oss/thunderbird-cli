@@ -175,6 +175,10 @@ Apareceram nas pastas de spam, mas viraram regra seriam um estrago:
 em massa quanto a Fatura e o Demonstrativo de Repasse da clínica. Não há regra
 por domínio que separe os dois — então não se mexe, e vai para o relatório.
 
+Isso vale para a **Unimed Três Corações**. As outras singulares (Mercosul,
+Paraná, Santa Catarina e Unimed do Brasil) têm regra própria desde 30/11/2026:
+vão para a Lixeira, veja a lista adiante.
+
 **Subdomínios da Unimed TC vão em destaque no relatório** (decisão dele em
 24/11/2026). Remetente terminado em `.unimedtc.coop.br` (por exemplo
 `controladorianotas@hospital.unimedtc.coop.br`, que pede nota fiscal da Fusex
@@ -207,6 +211,37 @@ Automático sem valor de arquivo.
 - `microsoftrewards.com` (Microsoft Rewards — pontos e prêmios)
 - `microsoftadvertising.com` (Microsoft Advertising — webinars e anúncios)
 - `mail.perplexity.ai` (Perplexity — propaganda do produto; o domínio raiz `perplexity.ai` fica de fora de propósito)
+- `unimedmercosul.coop.br` (Unimed Mercosul — boletim "Comunica")
+- `unimedpr.coop.br` (Unimed Paraná — boletins da secretaria)
+- `email.unimedsc.coop.br` (Unimed Santa Catarina — marketing e eventos; o domínio `unimedsc.coop.br` sem o `email.` fica de fora)
+- `unimed.coop.br` (Unimed do Brasil — boletins e convites; **não casa** `unimedtc.coop.br`, que é outro domínio)
+
+**Decisão do André em 30/11/2026, à tarde ("Criar a regra para a Lixeira"):**
+entraram as quatro outras singulares — Unimed Mercosul, Unimed Paraná, Unimed
+Santa Catarina e Unimed do Brasil. Elas reapareciam no relatório a cada rodada
+porque a Unimed estava protegida por inteiro. **Isso revoga a parte da decisão
+de 18/11/2026 que deixou a Unimed Paraná de fora** ("o sistema Unimed não se
+trata em bloco"): continua valendo que não se trata em bloco, e é por isso que
+a regra nomeia uma singular de cada vez em vez de casar `unimed`.
+
+**A Unimed Três Corações continua intocada**, com a proteção de antes: nada de
+`unimedtc.coop.br` nem dos seus subdomínios se move, porque de lá vêm a Fatura
+e o Demonstrativo de Repasse. Nenhum dos quatro domínios novos contém
+`unimedtc.coop.br`, então não há como um pegar o outro.
+
+Levantamento que embasou a regra (30/11, nas 4 contas, desde 01/10): Mercosul
+3 mensagens, todas de `mercosul@unimedmercosul.coop.br`; Santa Catarina 3, de
+`marketing@email.unimedsc.coop.br`; Unimed do Brasil 11, de cinco caixas
+diferentes em `unimed.coop.br` (`regulacao.saude@`, `tnumm@`, `natsub@`,
+`info.tibrasil@`, `produtos.ub@`), todas boletim ou convite; Paraná nenhuma
+desde 01/10 (entra pelo endereço já conhecido, `secretaria@unimedpr.coop.br`).
+
+**Ficaram de fora de propósito**, por não serem singulares e por misturarem
+coisa que não é propaganda: `unimedparticipacoes.com.br`,
+`centralrs.unimed.com.br` (de lá veio uma resposta de pessoa, "RES: Assinatura
+em lote"), `segurosunimed.com.br`, `faculdadeunimed.edu.br`,
+`unimedserragaucha.com.br`, `unimedmaisqueumplano.com.br` e `appunimed.com`
+(manda recuperação de senha). Essas continuam indo para o relatório.
 
 **Decisão do André em 28/11/2026, à tarde ("Lixeira + vira regra"):** entrou
 o `mail.perplexity.ai`. Nas quatro caixas há 7 mensagens da Perplexity desde
