@@ -215,6 +215,21 @@ Automático sem valor de arquivo.
 - `unimedpr.coop.br` (Unimed Paraná — boletins da secretaria)
 - `email.unimedsc.coop.br` (Unimed Santa Catarina — marketing e eventos; o domínio `unimedsc.coop.br` sem o `email.` fica de fora)
 - `unimed.coop.br` (Unimed do Brasil — boletins e convites; **não casa** `unimedtc.coop.br`, que é outro domínio)
+- `eventosuesc.com.br` (Unimed Santa Catarina — convites para o SUESC; outro domínio da mesma singular)
+- `lcomunicacao.com` (CBH 2027 — propaganda do congresso)
+- `email.microsoft.com` (Microsoft — propaganda do Copilot; **só este subdomínio**: `microsoft.com` e `accountprotection.microsoft.com` continuam em "nunca tocar")
+- `dashuniformes.com.br` (Dash Uniformes — propaganda)
+- `thetown.com.br` (The Town — venda de ingressos)
+- `n.dribbble.com` (Dribbble — newsletter)
+
+**Decisão do André em 03/12/2026 ("Sim, viram regra"):** entraram `eventosuesc.com.br`,
+`lcomunicacao.com`, `email.microsoft.com`, `dashuniformes.com.br`, `thetown.com.br`
+e `n.dribbble.com`. Todos reapareciam no relatório como 🤔 e foram para a Lixeira
+no mesmo dia, a pedido dele ("Vamos apagar e-mails desnecessários"). O
+`email.microsoft.com` casa só o subdomínio de propaganda, pelo mesmo motivo do
+`microsoftrewards.com` em 20/11: os códigos e alertas da Microsoft vêm de
+`microsoft.com` e de `accountprotection.microsoft.com`, que continuam intocáveis.
+Para reverter, apagar a linha.
 
 **Decisão do André em 30/11/2026, à tarde ("Criar a regra para a Lixeira"):**
 entraram as quatro outras singulares — Unimed Mercosul, Unimed Paraná, Unimed
