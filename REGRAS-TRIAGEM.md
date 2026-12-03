@@ -144,6 +144,28 @@ conflito. Casar pelo **domínio raiz** (o Acordo Certo usa 16 subdomínios).
 | `telediu.com.br` · `medpej.com.br` | 8 |
 | `metamail.com` · `magazinemedica.com.br` | 6 |
 | `servicodeentregas.com.br` ("CLARO") | — |
+| `marketing.insiderstore.com.br` (INSIDER) | 12 |
+| `meritocomercial.com.br` (Mérito Comercial) | 2 |
+| `appfast.com` (AppFast) | 1 |
+| `startupbase.app` (Startup Base) | 1 |
+| `discover@airbnb.com` (Airbnb — **só este endereço**) | 1 |
+
+**Decisão do André em 03/12/2026, à noite ("Sim, vire regra"):** entraram os
+cinco acima. São os remetentes de propaganda que estavam escondidos na pasta de
+spam do Yahoo enquanto ela não sincronizava (armadilha 25 da memória); agora que
+ela voltou a ser lida, cada um reapareceria no relatório a cada rodada — só o
+INSIDER são doze por semana.
+
+**Airbnb casa só o endereço `discover@airbnb.com`, nunca o domínio raiz**, que
+leva confirmação de reserva e recibo. Mesmo cuidado do Mercado Livre e da
+Amazon.
+
+**Ficaram de fora de propósito**, embora estivessem no mesmo bolo: a pesquisa da
+OpenAI (`surveys@openai.com`) e a novidade de produto do PostHog, porque são
+serviços que ele usa e os domínios levam cobrança e segurança; o Afya Whitebook
+(`pebmed.com.br`), que a decisão dele de 17/11 já tinha deixado fora de
+propósito; e a Avenue e a ASUS, que já estavam nas listas. Para reverter
+qualquer linha, basta apagá-la.
 
 **Decisão do André em 27/11/2026:** o `servicodeentregas.com.br` entrou aqui.
 Os e-mails chegam assinados "CLARO", mas o domínio não é da Claro — as faturas
