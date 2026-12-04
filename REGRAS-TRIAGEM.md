@@ -214,6 +214,39 @@ e o risco de acertar o alvo errado é maior que o ganho.
 > ⚠️ **O iCloud não tem pasta de lixo eletrônico.** Nessa conta, propaganda vai
 > para a Lixeira: não treina filtro e some em ~30 dias.
 
+## Responder: só rascunho, e o texto vem no chat
+
+**Decisão do André em 03/12/2026 ("Rascunho, você envia" + "Mas eu sempre quero
+que você coloque o texto aqui no chat para eu ler aqui mesmo").**
+
+Quando um e-mail merecer resposta, não se responde sozinho. Faz-se duas coisas,
+sempre as duas:
+
+1. **O texto inteiro da resposta vai no chat**, para ele ler ali mesmo, sem
+   precisar abrir o Thunderbird.
+2. **Um rascunho é gravado na pasta de rascunhos da conta que recebeu o
+   e-mail**, pela regra de responder pelo mesmo endereço. Ele abre e envia.
+
+**Nada sai sem a palavra dele.** Enviar direto só quando ele mandar enviar
+aquela mensagem, como em 03/12 na resposta à Maria Inês ("Faça um texto... e
+envie").
+
+A ferramenta é `rascunho.py` do pacote de 03/12:
+`python3 rascunho.py <messageId> <arquivo-com-o-texto>`. O `messageId` tem de vir
+de uma listagem NOVA, porque o id muda de pasta para pasta. A identidade sai da
+conta: `account1` = id1 (Yahoo), `account3` = id2 (@me.com), `account4` = id3
+(garb). O script **recusa** a conta da Clínica.
+
+**A conta da Clínica fica de fora** (decisão dele na mesma conversa): quem cuida
+dela é a Thalita, gerente.
+
+**O que nunca vira resposta automática**, nem como rascunho sem ele pedir:
+dinheiro, prazo, cobrança, órgão público e qualquer coisa da Unimed — o
+levantamento dos 10 dias anteriores a 03/12 mostrou que é disso que a caixa
+vive, e resposta pronta nesses casos erra caro. O único padrão repetido que
+valeria texto fixo é o **primeiro contato de desconhecido**: confirmar que
+chegou e perguntar qual é o assunto.
+
 ## Vão para a Lixeira
 
 Automático sem valor de arquivo.
