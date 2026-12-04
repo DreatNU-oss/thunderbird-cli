@@ -374,6 +374,43 @@ continuam intocáveis. Casar por estes dois domínios, nunca pelo nome "Microsof
 
 ---
 
+## Pedido de orçamento em nome de órgão público — relatar, nunca criar regra
+
+**Caso do André em 04/12/2026** (ele disse "Parece link com vírus - apagar
+imediatamente"). Chegou na conta iCloud, em 02/12 às 21h12, um e-mail assinado
+**"Camara Municipal de Frei Lagonegro"**, assunto "URGENTE: Solicitação de
+Orçamento – ATUALIZADO 02/12". O filtro tinha mandado para a Lixeira; a rodada
+das 6h36 o trouxe para o relatório, ele mandou resgatar, leu e mandou apagar.
+Está na Lixeira do iCloud. Era o **único** e-mail desse remetente nas quatro
+contas, em qualquer pasta: disparo único, não conversa em andamento.
+
+Os três sinais que identificam o padrão, e que o relatório deve dizer sempre
+que algo assim aparecer:
+
+1. **Endereço de Gmail ou outro genérico** assinando como órgão público. Câmara,
+   prefeitura e secretaria de verdade escrevem de domínio `.gov.br`. Aqui era
+   `camaramunicipaldefreilagonegro@gmail.com`.
+2. **O e-mail não diz o que quer.** Não nomeia os serviços, nem a clínica, nem
+   o André: tudo está "no documento em anexo", que na verdade é só um **link de
+   download**. O arquivo é a isca.
+3. **Urgência no assunto** ("URGENTE", "ATUALIZADO <data>") sem nenhum histórico
+   de contato.
+
+**Nunca clicar no link nem baixar o PDF**, em nenhuma hipótese, nem para
+"conferir se é golpe".
+
+**Isto não vira regra automática**, decisão dele na mesma conversa. Por
+endereço, a regra pegaria só este endereço, e o golpe troca de conta toda
+semana; por texto do assunto, cairia na armadilha 7 do `CAIXAS-ESTADO.md` e
+arrastaria pedido de orçamento legítimo, que a clínica recebe de verdade. Então
+o remetente desse tipo continua indo **numerado para o relatório**, em 🔴
+PRECISA DE VOCÊ — URGENTE, com os três sinais acima escritos, e ele decide.
+
+**A forma segura de checar**, quando houver dúvida de que possa ser real
+(Frei Lagonegro, por exemplo, é um município de Minas que existe): ligar para o
+órgão pelo telefone do site oficial dele, **nunca** pelo contato que vem no
+e-mail.
+
 ## Arquivar por ano
 
 Mensagens de sistemas automáticos com mais de um ano vão para
